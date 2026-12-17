@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amivo – Hilfe und häufige Fragen</title>
+<link rel="icon" type="image/png" href="amivo-logo.png">
+<meta name="claude:search" content="Hilfeseite mit häufigen Fragen zur Android-App Amivo, die mit einem großen grünen Knopf täglich ein Lebenszeichen gibt. Leser finden einfache Antworten zu Einrichtung, Notfallkontakten, Notruf, Grenzen der App und Datenschutz. Große Schrift, hoher Kontrast, grüner Kopfbereich mit gezeichnetem Knopf. Auch FAQ, Support-Seite, Datenschutzerklärung.">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a10);--ink:light-dark(#111111,#f4f7f2);--soft:light-dark(#f1f5ef,#18261a);--green:#1b5e20;--green-ink:light-dark(#1b5e20,#9ed89f);--red:light-dark(#b71c1c,#ff8a80);--line:light-dark(#424242,#9aa59a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Atkinson Hyperlegible",Verdana,Arial,sans-serif;overflow-x:clip}
+a{color:var(--green-ink);text-underline-offset:3px;text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:4px solid #ffb300;outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#ffb300;color:#000;padding:12px 16px;z-index:9}
+header{background:var(--green);color:#fff}
+.hero{max-width:1100px;margin:auto;padding:40px 20px 48px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1 .logo{width:1.4em;height:1.4em;flex:none}
+.hero h1{display:flex;align-items:center;gap:16px;font-size:clamp(40px,7vw,60px);line-height:1.05;margin:0 0 12px}
+.hero p{font-size:24px;margin:0 0 24px;max-width:30ch}
+.hero a.cta{display:inline-block;background:#fff;color:var(--green);font-weight:700;padding:14px 24px;border-radius:12px;text-decoration:none;min-height:56px}
+.knopf{width:100%;max-width:320px;aspect-ratio:1;margin:auto;border-radius:50%;background:#2e7d32;border:10px solid #fff;display:grid;place-items:center;font-size:clamp(32px,6vw,48px);font-weight:700;box-shadow:0 18px 0 #0d3d10}
+nav{background:var(--soft);border-bottom:2px solid var(--line)}
+nav ul{max-width:1100px;margin:auto;padding:12px 20px;list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px}
+nav a{display:inline-block;padding:8px 0;font-weight:700}
+main{max-width:820px;margin:auto;padding:24px 20px 64px}
+h2{font-size:34px;line-height:1.15;margin:48px 0 8px;color:var(--green-ink)}
+h3{font-size:25px;line-height:1.25;margin:32px 0 6px}
+p,li{max-width:65ch}
+.wichtig{border:3px solid var(--red);border-radius:12px;padding:16px 20px;margin:24px 0}
+.wichtig strong{color:var(--red)}
+ol.schritte{padding-left:1.4em}ol.schritte li{margin:8px 0}
+.leer{background:var(--soft);padding:2px 8px;border-radius:6px;border:1px dashed var(--line)}
+footer{background:var(--soft);border-top:2px solid var(--line);padding:24px 20px;text-align:center}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.knopf{max-width:200px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header>
+  <div class="hero">
+    <div>
+      <h1><img class="logo" src="amivo-logo.png" alt="" width="84" height="84">Amivo</h1>
+      <p>Täglich ein Lebenszeichen. Hier finden Sie Antworten auf die häufigsten Fragen.</p>
+      <a class="cta" href="#einrichten">So richten Sie Amivo ein</a>
+    </div>
+    <div class="knopf" role="img" aria-label="Der große grüne Knopf mit der Aufschrift Mir geht es gut">Mir geht es gut</div>
+  </div>
+</header>
+<nav aria-label="Themen auf dieser Seite">
+  <ul>
+    <li><a href="#was">Was ist Amivo?</a></li>
+    <li><a href="#einrichten">Einrichten</a></li>
+    <li><a href="#notruf">Notruf</a></li>
+    <li><a href="#grenzen">Grenzen</a></li>
+    <li><a href="#kosten">Kosten</a></li>
+    <li><a href="#datenschutz">Datenschutz</a></li>
+    <li><a href="#kontakt">Kontakt</a></li>
+  </ul>
+</nav>
+<main id="inhalt">
+
+<div class="wichtig" role="note">
+  <strong>Wichtig:</strong> Amivo ersetzt keinen Notruf. Im Notfall rufen Sie bitte immer selbst die <strong>112</strong> an.
+</div>
+
+<h2 id="was">Was ist Amivo?</h2>
+<p>Amivo ist eine einfache App für Android-Handys. Sie drücken einmal am Tag auf den großen grünen Knopf und zeigen damit: Mir geht es gut. Wenn Sie das zu lange nicht tun, schickt Ihr Handy automatisch eine SMS an Menschen, die Sie vorher ausgewählt haben.</p>
+
+<h3>Für wen ist Amivo gedacht?</h3>
+<p>Für alle, die allein leben und möchten, dass jemand nachschaut, wenn sie sich nicht melden. Zum Beispiel ältere Menschen, Menschen mit Erkrankungen oder Menschen, die viel allein unterwegs sind.</p>
+
+<h3>Muss ich jeden Tag drücken?</h3>
+<p>Sie legen selbst fest, wie lange Amivo wartet, zum Beispiel 24 Stunden. Erst wenn diese Zeit ohne Knopfdruck vergeht, wird gewarnt. Jeder Druck startet die Zeit neu. Oben auf dem Startbildschirm steht immer, bis wann Sie sich melden sollten. Kurz vorher (bis zu 2 Stunden) erinnert Sie Amivo mit einer Benachrichtigung. Dort können Sie direkt auf <strong>Mir geht es gut</strong> tippen.</p>
+
+<h3>Muss ich dafür jedes Mal die App öffnen?</h3>
+<p>Nein. Legen Sie das Amivo-Widget auf den Startbildschirm: lange auf eine freie Stelle tippen, <strong>Widgets</strong> wählen, Amivo suchen und das grüne Feld auf den Bildschirm ziehen. Ein Tipp darauf genügt.</p>
+
+<h2 id="einrichten">Wie richte ich Amivo ein?</h2>
+<ol class="schritte">
+  <li>Öffnen Sie Amivo und tippen Sie unten auf <strong>Einstellungen und Kontakte</strong>.</li>
+  <li>Tragen Sie Ihren <strong>Namen</strong> ein. Er steht in jeder Nachricht, damit man weiß, von wem sie kommt.</li>
+  <li>Tippen Sie auf <strong>Kontakt aus dem Telefonbuch wählen</strong> und dann auf eine Person. Sie können auch eine Nummer selbst eintippen.</li>
+  <li>Stellen Sie mit <strong>−</strong> und <strong>+</strong> ein, nach wie vielen Stunden gewarnt werden soll.</li>
+  <li>Erlauben Sie Amivo, SMS zu senden und Benachrichtigungen zu zeigen. Amivo erklärt Ihnen vorher, wofür.</li>
+  <li>Bringen Sie unter <strong>Zuverlässigkeit</strong> alle drei Punkte auf Grün. Dabei hilft am besten ein Angehöriger.</li>
+  <li>Tippen Sie auf <strong>Test-SMS an alle senden</strong>. So sehen Sie, ob alles klappt.</li>
+</ol>
+<p>Alles wird sofort gespeichert. Sie müssen nichts extra speichern.</p>
+
+<h3>Wer bekommt die Nachricht?</h3>
+<p>Alle Personen, die Sie als Notfallkontakt eingetragen haben. Bitte sprechen Sie vorher mit ihnen, damit sie wissen, was eine SMS von Amivo bedeutet.</p>
+
+<h3>Was steht in der SMS?</h3>
+<p>Zum Beispiel: „Automatische Nachricht von Maria (App Amivo): Ich habe mich seit mehr als 24 Stunden nicht gemeldet. Bitte ruf mich an oder sieh nach mir.“</p>
+
+<h3>Bekommen meine Kontakte ständig SMS?</h3>
+<p>Nein. Pro verpasster Frist geht genau eine SMS raus. Die nächste kann erst kommen, nachdem Sie wieder gedrückt haben. Drücken Sie nach einer Warnung doch noch, bekommen Ihre Kontakte automatisch eine <strong>Entwarnung</strong>: „Ich habe mich gerade wieder gemeldet. Es ist alles in Ordnung.“</p>
+
+<h2 id="notruf">Wie funktioniert der Notruf?</h2>
+<p>Wenn Sie den Notruf in den Einstellungen eingeschaltet haben, drücken Sie den großen Knopf <strong>3-mal schnell hintereinander</strong>. Der Knopf wird dann <strong>gelb</strong>, zeigt ein Warnzeichen und „Hilfe wird gerufen in 10 Sekunden“.</p>
+<ul>
+  <li>Tippen Sie auf <strong>ABBRECHEN</strong>, wenn es ein Versehen war.</li>
+  <li>Sonst bekommen alle Notfallkontakte eine Notfall-SMS.</li>
+  <li>Wenn Sie es eingeschaltet haben, ruft Ihr Handy danach die oberste Person in Ihrer Liste an.</li>
+  <li>Danach wird der Knopf <strong>rot</strong>, zeigt eine Glocke und „Hilfe ist informiert“. Mit <strong>Fertig, zurück zum Knopf</strong> wird er wieder grün.</li>
+</ul>
+<p>Während des Countdowns bricht weiteres Tippen auf den gelben Knopf nichts ab. Abbrechen geht nur mit dem eigenen Knopf darunter.</p>
+
+<h3>Geht das auch mit WhatsApp, Signal oder Telegram?</h3>
+<p>Mit <strong>Telegram</strong> ja, zusätzlich zur SMS. Ein Angehöriger legt dafür einmal einen Telegram-Bot an und lädt ihn in die Familiengruppe ein. Die Anleitung steht in Amivo unter <strong>Einstellungen › Telegram</strong>. Dafür braucht Ihr Handy Internet.</p>
+<p><strong>WhatsApp und Signal</strong> erlauben es Apps leider nicht, automatisch Nachrichten zu senden. Deshalb kann Amivo dort keine Warnung verschicken, wenn Sie sich nicht melden. Nach einem Notruf kann Amivo Ihnen aber anbieten, die Nachricht per WhatsApp oder Signal zu teilen. Dann wählen Sie den Chat und tippen selbst auf Senden. Das schalten Sie in den Einstellungen unter <strong>Notruf</strong> ein.</p>
+
+<h3>Kann ich festlegen, wer angerufen wird?</h3>
+<p>Ja. In den Einstellungen tippen Sie bei einer Person auf <strong>Beim Notruf diese Person anrufen</strong>.</p>
+
+<h3>Erkennt Amivo Stürze?</h3>
+<p>Nein. Amivo hat keine Sturzerkennung. Handys erkennen Stürze nicht zuverlässig. Wenn Sie das brauchen, fragen Sie nach einer Uhr mit Sturzerkennung oder einem Hausnotruf.</p>
+
+<h2 id="grenzen">Wann funktioniert Amivo nicht?</h2>
+<div class="wichtig" role="note">
+  <p><strong>Amivo kann keine SMS senden, wenn</strong></p>
+  <ul>
+    <li>das Handy ausgeschaltet ist oder der Akku leer ist,</li>
+    <li>kein Mobilfunknetz da ist, zum Beispiel im Keller oder im Flugmodus,</li>
+    <li>die Erlaubnis für SMS entzogen wurde,</li>
+    <li>kein Notfallkontakt eingetragen ist.</li>
+  </ul>
+</div>
+
+<h3>Warum kam die SMS etwas später?</h3>
+<p>Amivo stellt sich einen Wecker genau auf das Ende Ihrer Frist. Damit er auf die Minute genau klingelt, braucht Amivo die Erlaubnis <strong>Wecker und Erinnerungen</strong>. Ohne sie kann es einige Minuten später werden. Manche Handys (zum Beispiel von Xiaomi, Huawei oder Samsung) beenden Apps im Hintergrund, um Strom zu sparen. Nehmen Sie Amivo deshalb von der <strong>Akku-Optimierung</strong> aus. Beides finden Sie in Amivo unter <strong>Einstellungen › Zuverlässigkeit</strong>.</p>
+
+<h3>Was passiert, wenn kein Empfang da ist?</h3>
+<p>Kommt eine SMS nicht durch, versucht Amivo es nach 1, 2, 4, 8 und 16 Minuten erneut. Klappt es gar nicht, zeigt Amivo Ihnen eine Benachrichtigung.</p>
+
+<h3>Funktioniert Amivo nach einem Neustart weiter?</h3>
+<p>Ja. Nach einem Neustart stellt Amivo alle Wecker von selbst neu und holt eine verpasste Prüfung sofort nach. Auch ein laufender Notruf-Countdown geht nicht verloren.</p>
+
+<h3>Ich kann Rot und Grün schlecht unterscheiden.</h3>
+<p>Schalten Sie in den Einstellungen unter <strong>Farben</strong> die <strong>Farben für Farbschwäche</strong> ein. Dann ist der Knopf blau statt grün, orange statt gelb und violett statt rot. Jeder Zustand hat außerdem ein eigenes Zeichen (Haken, Warnzeichen, Glocke) und einen eigenen Text, und TalkBack sagt ihn an.</p>
+
+<h3>Gibt es Amivo auch in anderen Sprachen?</h3>
+<p>Ja, in allen 24 Amtssprachen der EU, zum Beispiel Deutsch, Englisch, Französisch, Italienisch, Spanisch, Polnisch, Kroatisch, Ungarisch oder Griechisch. Die Übersetzungen sind noch nicht von Muttersprachlern geprüft. Amivo nimmt die Sprache Ihres Handys. In den Einstellungen unter <strong>Sprache</strong> können Sie eine andere wählen. Die Nachrichten an Ihre Kontakte kommen dann ebenfalls in dieser Sprache.</p>
+
+<h3>Kann ich die Schrift größer machen?</h3>
+<p>Ja. Amivo nutzt die Schriftgröße Ihres Handys. Stellen Sie sie in den Android-Einstellungen unter <strong>Display</strong> oder <strong>Bedienungshilfen</strong> größer ein. Amivo funktioniert auch mit der Vorlesefunktion TalkBack.</p>
+
+<h2 id="kosten">Was kostet Amivo?</h2>
+<p>Die SMS und Anrufe laufen über Ihren Handyvertrag. Je nach Tarif können dafür Kosten entstehen. Amivo braucht kein Konto. Internet braucht Amivo nur für die freiwillige Telegram-Benachrichtigung.</p>
+
+<h2 id="datenschutz">Datenschutz</h2>
+<p><strong>Kurz gesagt:</strong> Ihre Daten bleiben auf Ihrem Handy. Amivo hat keinen Server, kein Konto, keine Werbung und kein Tracking. Ins Internet geht Amivo nur, wenn Sie selbst die Telegram-Benachrichtigung einschalten.</p>
+<p><a href="datenschutz.html">Ganze Datenschutzerklärung lesen</a> (auch auf Englisch)</p>
+
+<h2 id="kontakt">Kontakt und Hilfe</h2>
+<p>Ihre Frage war nicht dabei? Schreiben Sie uns: <a href="mailto:niklas.aigelsreiter@gmx.net">niklas.aigelsreiter@gmx.net</a></p>
+</main>
+<footer>
+  <p>Amivo – Täglich ein Lebenszeichen</p>
+  <p><a href="datenschutz.html">Datenschutz</a> · <a href="datenschutz.html#impressum">Impressum</a></p>
+</footer>
+</body>
+</html>
